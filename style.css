@@ -1,0 +1,273 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+.mains{
+     overflow: hidden;
+       transition: height 0.5s ease; 
+    position: fixed;
+width: 1700px;
+background: transparent;
+backdrop-filter: blur(10px);
+}
+.logo{
+    height:40px ;
+    width: 300px ;
+margin-top: 25px;
+
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    border: 1px solid rgb(4, 15, 26);
+    background-color:rgb(255, 255, 255) ;
+    background-color: rgba(254, 251, 251, 0);
+    position: sticky;
+    width: 100%;
+    backdrop-filter:blur(10px);
+    
+    /* position: relative; */
+}
+
+.slider {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    /* position: relative; */
+    z-index: 1;
+    overflow: hidden;
+  
+}
+    /* height: 200px; */
+.timiline{
+animation: forwards 5s;
+}
+.images{
+    margin-top: 50px;
+}    
+
+
+.search{
+    width: 40%;
+    height: 40px;
+    border-radius: 20px;
+    margin-right:200px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+    margin-left: 200px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.links{
+    margin-top: 45px;
+    margin-right: 40px;
+    display: flex;
+    gap: 40px;
+}
+.nav:hover{
+    height: 200px;
+}
+.extra{
+      padding: 0 20px;
+    opacity: 1;
+     transform: translateY(-15px);
+    transition: opacity 0.4s ease, transform 0.4s ease; 
+    color: black;
+    background-color: rgb(247, 249, 248);
+    background: transparent;
+    border: 0px;
+  
+ 
+
+display: flex;
+justify-content: center;
+gap: 60px;
+
+}
+.first_watch{
+    height: 745px;
+    width: 600px;
+    margin-left: 500px;
+}   
+.ffff{
+    border: dotted rgb(134, 143, 151);
+}  
+.navy{
+    color: navy;
+    border: dotted;
+}
+#mens{
+ background-image: url("titan_men.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 90vh;
+    text-align: center;
+    
+}
+.titanm{
+    height: 300px;
+    width: 300px;
+    /* margin-top:250px ;
+    margin-left:700px ;
+    margin-right:300px ;
+    margin-bottom:80px ; */
+    margin-top:180px ;
+    margin-left: 400px;
+}
+.titanmm{
+    height: 200px;
+    width: 200px;
+       /* margin-top:100px ; */
+       margin-top: 200px;
+
+}
+.men_img{
+    display: flex;
+       justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin-left:200px ;
+    margin-top: 80px;
+}
+
+#women_img{
+    display: flex;
+       justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin-right:600px ;
+    margin-top: 80px;
+}
+#women{
+ background-image: url("women.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 90vh;
+    text-align: center;
+}
+#premium_watch{
+display: flex;
+text-align: center;
+justify-content: space-between;
+margin-top: 100px;
+margin-left: 50px;
+margin-bottom:150px ;
+margin-right: 50px;
+    
+    
+}
+.venom{
+    height: 350px;
+    width: 350px;
+    
+}
+.jeaul{
+    height: 350px;
+    width: 350px;
+}
+.derror{
+    height: 350px;
+    width: 350px;
+}
+.appiune{
+    height: 350px;
+    width: 350px;
+}
+.first{
+    margin-top: 130px;
+    background-color: rgb(255, 255, 255);
+    background-image: url(baa.webp); 
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.contact{
+    text-align: center;
+    height: 90vh;
+    margin-top: 100px;
+} 
+.mnb{
+border: 5px solid rgb(51, 46, 63);
+border-radius: 15px;
+padding: 10px;
+}
+
+.qwe{
+border: 5px solid rgb(185, 165, 12);
+border-radius: 15px;
+padding: 10px;
+}
+
+.asd{
+border: 5px solid rgb(94, 94, 88);
+border-radius: 15px;
+padding: 10px;
+}
+.iop{
+border: 5px solid rgb(3, 0, 10);
+border-radius: 15px;
+padding: 10px;
+}
+.iop:hover{
+transform: translateY(-15px);
+
+}
+.mnb:hover{
+transform: translateY(-15px);
+
+}
+.qwe:hover{
+transform: translateY(-15px);
+
+}
+.asd:hover{
+transform: translateY(-15px);
+
+}
+.premium{
+    text-align: center;
+}
+.dd{
+    margin-top: -30px; 
+    text-align: center;
+    
+}
+i{
+text-align: center;
+justify-content: center;
+display: flex;
+}
+
+/* .images img {
+    position: absolute;
+    width: 100%;
+    height: 80%;
+    object-fit: cover;
+    animation: slide 12s infinite;
+    margin-top: 130px;
+}
+
+@keyframes slide {
+    0% { transform: translateX(100%); }
+    10%, 30% { transform: translateX(0); }
+    40%, 100% { transform: translateX(-100%); }
+} */
+ .mmmmm{
+    margin-top: 110px;
+ }
+.last{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+    padding-bottom: 90px;
+    background-color: rgb(233, 231, 228);
+
+
+}
